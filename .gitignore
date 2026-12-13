@@ -1,0 +1,10 @@
+node_modules
+dist
+source-frames
+.DS_Store
+*.log
+.taste-skill/chrome-*
+shots/tmp
+.impeccable/review
+shots/
+.playwright-cli/

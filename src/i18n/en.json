@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "title": "AC Repair Jeddah 24/7 | Fridge & Washing Machine Repair – Al Madina Refrigeration",
+    "description": "AC repair in Jeddah, day or night. Engineer Nasir also repairs fridges, washing machines, ovens and vacuum cleaners at your home. Call or WhatsApp 058 055 1304.",
+    "keywords": "AC repair Jeddah, fridge repair Jeddah, washing machine repair Jeddah, oven repair Jeddah, appliance repair Jeddah, 24 hour AC repair Jeddah",
+    "ogAlt": "A white split AC opened into its parts on a dark navy background"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "services": "Services",
+    "how": "How it works",
+    "about": "About",
+    "contact": "Contact",
+    "call": "Call now",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "home": "Al Madina Refrigeration, home"
+  },
+  "hero": {
+    "label": "24/7 · Jeddah",
+    "title": "Fast, expert AC and appliance repair in Jeddah",
+    "sub": "Engineer Nasir comes to your home, finds the fault and fixes it, day or night.",
+    "call": "Call now",
+    "whatsapp": "WhatsApp",
+    "mid": "We know every part inside your AC.",
+    "end": "From filter to circuit board, we repair it all.",
+    "seeServices": "See our services",
+    "waMessage": "Hello, I need an appliance repaired in Jeddah.",
+    "canvasLabel": "A white split AC that opens into its parts as you scroll"
+  },
+  "services": {
+    "title": "One number for every appliance in your home",
+    "intro": "Tell us what stopped working. We come to you anywhere in Jeddah.",
+    "book": "Book this repair",
+    "waMessage": "Hello, I'd like to book a visit for {service} in Jeddah.",
+    "items": {
+      "ac": {
+        "title": "AC repair",
+        "desc": "Split and window units that stop cooling, leak water, make noise or won't switch on.",
+        "chips": [
+          "Not cooling",
+          "Leaking water",
+          "Noisy",
+          "Won't start"
+        ]
+      },
+      "fridge": {
+        "title": "Refrigerator repair",
+        "desc": "Not cooling, frost build-up, leaks, or a motor that never stops."
+      },
+      "washer": {
+        "title": "Washing machine repair",
+        "desc": "Won't drain, won't spin, leaks, or stops halfway through a cycle."
+      },
+      "oven": {
+        "title": "Oven repair",
+        "desc": "Not heating, heating unevenly, or controls that don't respond."
+      },
+      "vacuum": {
+        "title": "Vacuum cleaner repair",
+        "desc": "Weak suction, won't start, or cuts out when it gets hot."
+      }
+    }
+  },
+  "how": {
+    "title": "From your call to a working appliance",
+    "intro": "Four steps, no surprises.",
+    "steps": [
+      {
+        "title": "Call or WhatsApp",
+        "text": "Tell us the appliance and what's wrong. A photo or short video helps."
+      },
+      {
+        "title": "The technician visits",
+        "text": "Engineer Nasir comes to your home in Jeddah at a time that suits you."
+      },
+      {
+        "title": "Diagnosis and a fair quote",
+        "text": "You hear what's wrong and what it costs before any work starts."
+      },
+      {
+        "title": "Repaired and tested",
+        "text": "The appliance is fixed and tested before the visit ends."
+      }
+    ]
+  },
+  "about": {
+    "title": "Meet Engineer Nasir",
+    "role": "Lead technician, Al Madina Refrigeration",
+    "bio": [
+      "Engineer Nasir handles every job personally, from a split AC that has stopped cooling to a washing machine that won't drain.",
+      "Each visit starts with a proper diagnosis, so you know what failed and why, and ends with the appliance tested and working."
+    ],
+    "photoAlt": "Engineer Nasir",
+    "photoPending": "Photo coming soon",
+    "cta": "Talk to Engineer Nasir"
+  },
+  "why": {
+    "title": "Why Jeddah households call us",
+    "items": [
+      {
+        "title": "Open 24/7",
+        "text": "AC failures don't wait for office hours, and neither do we. Call any time, day or night."
+      },
+      {
+        "title": "Fast response across Jeddah",
+        "text": "We come to your home, so you don't have to carry anything anywhere."
+      },
+      {
+        "title": "An experienced technician",
+        "text": "Engineer Nasir diagnoses and repairs each appliance personally."
+      },
+      {
+        "title": "Every major appliance",
+        "text": "ACs, fridges, washing machines, ovens and vacuum cleaners, with one number to call."
+      }
+    ]
+  },
+  "areas": {
+    "title": "Where we work in Jeddah",
+    "intro": "Home visits across the city, including these districts. Not on the list? Call us; we probably cover you.",
+    "mapTitle": "Map of Jeddah"
+  },
+  "reviews": {
+    "title": "What customers say",
+    "example": "Example review",
+    "prev": "Previous review",
+    "next": "Next review",
+    "goTo": "Show review {n}"
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "q": "How quickly can you get to me?",
+        "a": "We work 24 hours a day across Jeddah. When you call, we'll give you an arrival time based on where you are and the jobs already booked."
+      },
+      {
+        "q": "Which brands do you repair?",
+        "a": "We repair the AC, fridge, washing machine, oven and vacuum brands commonly sold in Saudi Arabia. Tell us the brand and model when you call and we'll confirm."
+      },
+      {
+        "q": "Do you come to my home?",
+        "a": "Yes. Every repair is a home visit anywhere in Jeddah. You don't need to move the appliance."
+      },
+      {
+        "q": "How do I book a repair?",
+        "a": "Call 058 055 1304, send a WhatsApp message, or fill in the form below. The form opens WhatsApp with your details already written."
+      },
+      {
+        "q": "Are you really available 24/7?",
+        "a": "Yes. You can call or message at any hour, including weekends and public holidays."
+      },
+      {
+        "q": "How can I pay?",
+        "a": "We'll confirm the payment options with you when you book, before the visit."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Book a repair",
+    "intro": "Call, WhatsApp, or send the form. It opens WhatsApp with everything filled in.",
+    "callLabel": "Call",
+    "whatsappLabel": "WhatsApp",
+    "available": "Available 24 hours, 7 days a week",
+    "form": {
+      "name": "Your name",
+      "phone": "Mobile number",
+      "phoneHint": "Saudi mobile, e.g. 05XXXXXXXX",
+      "district": "District",
+      "districtPlaceholder": "e.g. Al Rawdah",
+      "appliance": "Appliance",
+      "appliancePlaceholder": "Choose an appliance",
+      "problem": "What's the problem?",
+      "problemPlaceholder": "e.g. The AC runs but blows warm air",
+      "time": "Preferred time",
+      "timePlaceholder": "Choose a time",
+      "times": {
+        "asap": "As soon as possible",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "night": "Late night"
+      },
+      "submit": "Send on WhatsApp",
+      "note": "Nothing is stored on this website. Your details go straight to our WhatsApp.",
+      "errors": {
+        "name": "Please enter your name.",
+        "phone": "Enter a Saudi mobile number: 10 digits starting with 05.",
+        "district": "Please tell us your district.",
+        "appliance": "Please choose an appliance.",
+        "problem": "Please describe the problem in a few words.",
+        "time": "Please choose a time."
+      },
+      "message": {
+        "intro": "Hello, I'd like to book a repair.",
+        "name": "Name",
+        "phone": "Mobile",
+        "district": "District",
+        "appliance": "Appliance",
+        "problem": "Problem",
+        "time": "Preferred time"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "AC and home appliance repair in Jeddah, 24/7.",
+    "quick": "Quick links",
+    "contact": "Contact",
+    "location": "Jeddah, Saudi Arabia",
+    "rights": "All rights reserved."
+  },
+  "cta": {
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Chat with us on WhatsApp"
+  },
+  "pages": {
+    "services": {
+      "title": "AC, Fridge & Washing Machine Repair in Jeddah | Al Madina Refrigeration",
+      "description": "AC repair, refrigerator repair, washing machine, oven and vacuum cleaner repair at your home in Jeddah, 24/7. Book on WhatsApp or call 058 055 1304.",
+      "label": "Services"
+    },
+    "how": {
+      "title": "How Our Appliance Repair Works | Al Madina Refrigeration Jeddah",
+      "description": "Call or WhatsApp, a technician visits your home in Jeddah, you get a diagnosis and a fair quote, and the appliance is repaired and tested.",
+      "label": "How it works"
+    },
+    "about": {
+      "title": "About Engineer Nasir | Al Madina Refrigeration Jeddah",
+      "description": "Meet Engineer Nasir, the technician behind Al Madina Refrigeration: AC and home appliance repair across Jeddah, day or night.",
+      "label": "About"
+    },
+    "contact": {
+      "title": "Book an AC or Appliance Repair in Jeddah | Al Madina Refrigeration",
+      "description": "Book a home visit in Jeddah: call 058 055 1304, message us on WhatsApp, or send the form. Available 24 hours, 7 days a week.",
+      "label": "Contact"
+    }
+  },
+  "band": {
+    "title": "Something stopped working?",
+    "text": "Call now or send a WhatsApp message. We answer day and night.",
+    "book": "Book online"
+  },
+  "breadcrumbHome": "Home"
+}

@@ -1,0 +1,9 @@
+{
+  "pages": [
+    { "id": "home", "slug": "" },
+    { "id": "services", "slug": "services" },
+    { "id": "how", "slug": "how-it-works" },
+    { "id": "about", "slug": "about" },
+    { "id": "contact", "slug": "contact" }
+  ]
+}
